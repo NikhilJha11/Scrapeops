@@ -1,0 +1,24 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# Secrets and local env
+backend/.env
+frontend/.env
+.env
+
+# Logs and runtime output
+backend/*.log
+frontend/*.log
+backend/generated_audio/
+
+# Node
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
